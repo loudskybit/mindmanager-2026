@@ -1,0 +1,1 @@
+# Mindmanager 2026
